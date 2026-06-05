@@ -1,16 +1,54 @@
-## Hi there 👋
+# Hi, I'm Sai Sumanth Edavaka 👋
 
-<!--
-**sumanth0901/sumanth0901** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Linux System Administrator with 4+ years of experience in Linux, Cloud and Infrastructure Management.
 
-Here are some ideas to get you started:
+## Certifications
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- RHCSA
+- AWS Certified Cloud Practitioner
+- Microsoft Azure Administrator (AZ-104)
+
+## Skills
+
+### Linux
+- RHEL
+- CentOS
+- Ubuntu
+- Shell Scripting
+- System Administration
+
+### Cloud
+- AWS (EC2, IAM, S3)
+- Azure Virtual Machines
+
+### DevOps
+- Docker
+- Kubernetes
+- Terraform
+- Git & GitHub
+
+### Monitoring
+- Zabbix
+- Prometheus
+- Grafana
+- CloudWatch
+
+## Current Focus
+
+- Kubernetes
+- Terraform
+- CI/CD
+- DevOps Engineering
+
+## Projects
+
+- Linux Troubleshooting Notes
+- Bash Scripts
+- Docker Projects
+- Terraform Labs
+- Kubernetes Labs
+
+## Connect With Me
+
+- LinkedIn: www.linkedin.com/in/sumanth-edavaka
+- Email: eduvakasaisumanthsai@gmail.com
