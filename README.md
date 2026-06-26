@@ -7,6 +7,7 @@ Linux System Administrator with 4+ years of experience in Linux, Cloud and Infra
 - RHCSA
 - AWS Certified Cloud Practitioner
 - Microsoft Azure Administrator (AZ-104)
+- AWS Certified Cloudops Adminstrator
 
 ## Skills
 
